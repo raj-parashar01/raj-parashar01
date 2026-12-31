@@ -7,7 +7,7 @@
 ```bash
 ┌──(raj@github)-[~]
 └─$ whoami
-> Raj Parashar — Second-year CS Student & Software Developer
+> Raj Parashar — Second-year BCA Student & Software Developer
 
 └─$ cat focus.txt
 > Building responsive web apps, REST APIs, and practical tools.
