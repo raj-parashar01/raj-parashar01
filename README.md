@@ -11,7 +11,7 @@
     <td width="50%" valign="top">
       <h3>🧑‍💻 About Me</h3>
       <p>
-        Second-year Computer Science student passionate about building scalable web applications, REST APIs, and practical software tools.
+        Second-year BCA student passionate about building scalable web applications, REST APIs, and practical software tools.
       </p>
       <ul>
         <li>🔭 Currently building full-stack projects & exploring System Design</li>
