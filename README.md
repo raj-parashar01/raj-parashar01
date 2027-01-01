@@ -21,7 +21,7 @@
     </td>
     <td width="50%" valign="top" align="center">
       <h3>📊 GitHub Stats</h3>
-      <img src="https://github-readme-stats.vercel.app/api?username=raj-parashar01&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="Raj's GitHub Stats" width="100%" />
+      <img src="https://github-stats-extended.vercel.app/api?username=raj-parashar01&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="Raj's GitHub Stats" width="100%" />
     </td>
   </tr>
 </table>
@@ -45,7 +45,7 @@
     </td>
     <td width="40%" valign="top" align="center">
       <h3>💻 Top Languages</h3>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raj-parashar01&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="100%" />
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=raj-parashar01&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="100%" />
     </td>
   </tr>
 </table>
