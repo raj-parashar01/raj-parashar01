@@ -1,6 +1,6 @@
 <!-- Header Card -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Raj+Parashar+%F0%9F%91%8B;Second-Year+CS+Student+%26+Developer;Open+for+Remote+SDE+Internships!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Raj+Parashar+%F0%9F%91%8B;Second-Year+BCA+Student+%26+Developer;Open+for+Remote+SDE+Internships!" alt="Typing SVG" />
 </div>
 
 <br/>
